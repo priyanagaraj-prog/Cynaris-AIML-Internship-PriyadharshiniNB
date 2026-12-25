@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cynaris-three-week-work"
+version = "1.0.0"
+description = "Three-week AI/ML internship practical tasks"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["cynaris*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

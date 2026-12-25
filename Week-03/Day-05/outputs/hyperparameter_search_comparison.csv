@@ -1,0 +1,3 @@
+search,best_cv_macro_f1,test_accuracy,test_macro_f1,best_params
+GridSearchCV,0.9926570048309179,0.9444444444444444,0.9407407407407407,"{'svc__C': 10, 'svc__gamma': 'scale', 'svc__kernel': 'rbf'}"
+RandomizedSearchCV,0.9926570048309179,0.9444444444444444,0.9407407407407407,"{'svc__C': np.float64(21.368329072358772), 'svc__gamma': 'auto', 'svc__kernel': 'rbf'}"
